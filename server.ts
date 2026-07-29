@@ -1,3 +1,4 @@
+import 'dotenv/config';
 import express from 'express';
 import path from 'path';
 import { GoogleGenAI } from '@google/genai';
@@ -5,7 +6,8 @@ import { SYSTEM_PROMPT, buildPrompt } from './src/utils/promptBuilder.js';
 import { validateTripData } from './src/utils/validation.js';
 
 const app = express();
-const PORT = 3000;
+// Render provides PORT at runtime. Keep 3000 as the local-development default.
+const PORT = Number(process.env.PORT) || 3000;
 
 app.use(express.json({ limit: '10mb' }));
 

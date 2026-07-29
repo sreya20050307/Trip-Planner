@@ -36,6 +36,16 @@ npm run build
 npm start
 ```
 
+### Deploying to Render
+
+Create a **Web Service** from this repository, then use:
+
+- Build Command: `npm install && npm run build`
+- Start Command: `npm start`
+
+In **Environment**, add a secret environment variable named `GEMINI_API_KEY` and
+paste a newly generated Gemini API key as its value. Do not create or commit a
+`.env` file for Render; Render supplies this value to the server at runtime.
 ---
 
 ## 🛡️ Key Technical Features & Architecture
