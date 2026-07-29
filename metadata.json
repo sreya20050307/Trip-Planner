@@ -1,0 +1,6 @@
+{
+  "name": "Trip Planner AI",
+  "description": "AI-powered structured itinerary generator with interactive day-by-day management and robust error handling",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
